@@ -6,7 +6,7 @@ require (
 	github.com/aws/aws-sdk-go-v2 v1.48.2
 	github.com/aws/aws-sdk-go-v2/service/sns v1.48.2
 	github.com/stretchr/testify v1.12.1
-	github.com/tsarna/vinculum-bus v0.20.0
+	github.com/tsarna/vinculum-bus v0.21.0
 	github.com/tsarna/vinculum-wire v0.5.0
 	go.opentelemetry.io/otel v1.47.0
 	go.opentelemetry.io/otel/metric v1.47.0
